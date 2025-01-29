@@ -29,9 +29,11 @@ que soportan una base diferente a la ensamblada.
 | Contig_1_187.699| 269| 0.643123|187.699|0|
 | Contig_409_341.426| 61252| 0.672892|341.426|1|
 
-> ensayando
+> [!NOTE] 
+>
+> Este ejemplo se sacó de la primera y última fila del archivo LengthDepth.csv
 
-> **Note**: This is a blue note box.
+> Se observa una gran discrepancia entre la longitud de ambos experimentos, pero ambos poseen un GS similar
 
 # Características de los ensamblajes
 
