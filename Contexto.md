@@ -1,5 +1,4 @@
-# Proyecto de Genómica para
-Clasificación de Pureza
+# Proyecto de Genómica para Clasificación de Pureza
 
 ## Objetivo
 
@@ -24,6 +23,15 @@ por el número total de bases del Contig
 **AltAllels:** Número de alelos alternativos en el Contig. Después de ensamblar, se mapean los
 reads originales de la secuenciación al ensamblaje y se encuentran las posiciones en el contig
 que soportan una base diferente a la ensamblada.
+
+| Scaffold   | Length   | GC   | Depth | AltAllels |
+|------------|------------|------------|------------|------------|
+| Contig_1_187.699| 269| 0.643123|187.699|0|
+| Contig_409_341.426| 61252| 0.672892|341.426|1|
+
+> ensayando
+
+> **Note**: This is a blue note box.
 
 # Características de los ensamblajes
 
