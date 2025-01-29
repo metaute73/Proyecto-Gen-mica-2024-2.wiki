@@ -25,7 +25,7 @@ por el número total de bases del Contig
 reads originales de la secuenciación al ensamblaje y se encuentran las posiciones en el contig
 que soportan una base diferente a la ensamblada.
 
-#Características de los ensamblajes
+# Características de los ensamblajes
 
 Los genomas de las bacterias son circulares y típicamente constan de entre 2 y 5 millones de
 bases. En un experimento de cultivo y secuenciación genómica de una bacteria se desearía
@@ -59,7 +59,7 @@ Cuando hay contaminación de bacterias poco dominantes, lo que se observa normal
 una aglomeración de muchos contigs pequeños a profundidades menores al pico de la
 profundidad del Contig más grande.
 
-#Clasificación esperada
+# Clasificación esperada
 
 **Puro:** Existe poca contaminación y se puede considerar que solo hay una bacteria
 
