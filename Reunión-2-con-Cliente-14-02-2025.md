@@ -8,9 +8,9 @@
 * revisar la diferencia de profundidad de ambos picos de longitud (si está en un rango 0-100, muy posiblemente se trata de una sola bacteria).
 * Si hay scaffolds muy largos >600000 en longitud, el experimento muy probablemente está bien.
 * Realizar la métrica del N50.
-* Intentar graficar las distribuciones gaussianas de las longitudes.
+* Intentar graficar las distribuciones gaussianas de las longitudes. ✅
 * Si sumamos las longitudes y el resultado da más de 6 millones muy probablemente estemos ante 2 o más bacterias.
-* Agrupar por profundidad y acumular las longitudes y analizar esa distribución.
+* Agrupar por profundidad y acumular las longitudes y analizar esa distribución. ✅
 * Graficar el color del contenido GC.
 * Recordar que podríamos estar ante 2 sepas de la misma bacteria.
 * Si notamos que hay algún pico con el doble de profundidad que algún otro importante, puede ser error de duplicación y no otra bacteria.
