@@ -4,7 +4,7 @@ $$
 P = \sum_{j=2}^{7} \sqrt{L_1 \cdot L_j} \cdot \left| D(L_1, L_j) \right|
 $$
 
-📌 Objetivo: Penalizar casos donde los contigs tienen longitudes muy diferentes.
+📌 Objetivo: Penalizar casos donde los contigs tienen picos de longitudes a profundidades muy diferentes.
 
 **Calcula la raíz cuadrada del producto de las longitudes $L_1 * L_j$:** penalización más grande si ambos contigs son largos que si uno es largo y el otro no, la raíz cuadrada permite suavizar la métrica y que no saque valores tan grandes.
 
